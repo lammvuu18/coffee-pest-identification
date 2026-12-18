@@ -1,0 +1,31 @@
+# Datasets & raw archives (download separately from Roboflow)
+DATASETS/
+DATASETS-2/
+*.zip
+*.tar
+*.tar.gz
+
+# Virtual environments
+venv/
+venv_srv/
+.venv/
+env/
+
+# Model weights & training run outputs (too large for Git; keep curated metrics/plots in docs/)
+weights/
+runs/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+
+# Python caches & temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
+.DS_Store
+Thumbs.db
